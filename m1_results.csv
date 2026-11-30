@@ -1,0 +1,9 @@
+audio_s,baud,bps_board,bps_laptop,fmt,fs,n,n_good,ok,part,port,send_s,spp,why
+3.0,921600,51200.0,51182.25681758827,i16,16000,3,3,True,pkt,UART,1.8756500000017695,8,
+10.0,921600,84166.22830089426,84137.24277633273,i16,16000,3,3,True,pkt,UART,3.803309800045099,64,
+10.0,921600,89086.85968819598,89057.38793986238,i16,16000,3,3,True,pkt,UART,3.593188700033352,320,
+10.0,921600,91533.18077803204,91477.28438904528,i16,16000,3,3,True,pkt,UART,3.4981362000107765,1024,
+,921600,,,i16,16000,3,0,False,pkt,USB,,8,"loss: {'why': 'timeout', 'frames_ok': 2557, 'bad_crc': 1722, 'bad_len': 0, 'seq_gaps': 3426, 'dup': 0, 'samples': 20456, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 0, 'max_us': 0, 'avg_us': 0, 'uart_errors': 0, 'ms': 664}"
+,921600,,,i16,16000,3,0,False,pkt,USB,,64,"loss: {'why': 'timeout', 'frames_ok': 287, 'bad_crc': 748, 'bad_len': 0, 'seq_gaps': 0, 'dup': 0, 'samples': 18368, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 0, 'max_us': 0, 'avg_us': 0, 'uart_errors': 0, 'ms': 245}"
+,921600,,,i16,16000,3,0,False,pkt,USB,,320,"loss: {'why': 'end', 'frames_ok': 62, 'bad_crc': 146, 'bad_len': 1, 'seq_gaps': 439, 'dup': 0, 'samples': 19520, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 0, 'max_us': 0, 'avg_us': 0, 'uart_errors': 0, 'ms': 734}"
+,921600,,,i16,16000,3,0,False,pkt,USB,,1024,"loss: {'why': 'end', 'frames_ok': 21, 'bad_crc': 46, 'bad_len': 0, 'seq_gaps': 137, 'dup': 0, 'samples': 20480, 'stored': 0, 'where': 'none', 'store_full': 0, 'features': 0, 'max_us': 0, 'avg_us': 0, 'uart_errors': 0, 'ms': 782}"

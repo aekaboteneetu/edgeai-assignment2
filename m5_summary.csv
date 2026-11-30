@@ -1,0 +1,5 @@
+setting,mean_diff_db,max_diff_db,laptop_test_acc,board_test_acc,acc_drop_pct
+16k_i16_S1.0_filtered,0.0056,0.1344,66.67,66.67,0.0
+16k_i8_S1.0,1.6191,17.2928,66.67,56.25,10.42
+16k_i8_S0.25,1.0606,38.9613,66.67,45.83,20.83
+8k_i16_unfiltered,8.1603,58.9143,47.92,33.33,14.58

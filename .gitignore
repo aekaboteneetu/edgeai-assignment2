@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.wav
+speech_pool.npz
+m3_fast_*.npz
+m3_starter_*.npz

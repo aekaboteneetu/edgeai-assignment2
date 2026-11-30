@@ -1,0 +1,21 @@
+link,fs,fmt,need_Bps,real_time,note
+UART 115200,16000,f32,66600,no,sent in 27.91s for 5s audio
+UART 115200,16000,i16,33300,no,sent in 14.10s for 5s audio
+UART 115200,16000,i8,16650,no,sent in 7.20s for 5s audio
+UART 115200,8000,i16,16650,no,sent in 7.08s for 5s audio
+UART 115200,8000,i8,8325,yes,sent in 5.03s for 5s audio
+UART 921600,16000,f32,66600,yes,sent in 5.01s for 5s audio
+UART 921600,16000,i16,33300,yes,sent in 5.01s for 5s audio
+UART 921600,16000,i8,16650,yes,sent in 5.00s for 5s audio
+UART 921600,8000,i16,16650,yes,sent in 5.01s for 5s audio
+UART 921600,8000,i8,8325,yes,sent in 5.00s for 5s audio
+UART 2000000,16000,f32,66600,yes,sent in 5.01s for 5s audio
+UART 2000000,16000,i16,33300,yes,sent in 5.00s for 5s audio
+UART 2000000,16000,i8,16650,yes,sent in 5.00s for 5s audio
+UART 2000000,8000,i16,16650,yes,sent in 5.00s for 5s audio
+UART 2000000,8000,i8,8325,yes,sent in 5.00s for 5s audio
+USB,16000,f32,66600,yes,sent in 5.00s for 5s audio
+USB,16000,i16,33300,yes,sent in 5.00s for 5s audio
+USB,16000,i8,16650,yes,sent in 5.00s for 5s audio
+USB,8000,i16,16650,yes,sent in 5.00s for 5s audio
+USB,8000,i8,8325,yes,sent in 5.00s for 5s audio
